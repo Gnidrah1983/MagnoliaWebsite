@@ -434,6 +434,23 @@ a:hover { color: #fff; }
   font-size: 0.75rem;
 }
 
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  font-family: var(--font-head);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  transition: gap 0.2s;
+}
+.service-link svg { width: 14px; height: 14px; transition: transform 0.2s; }
+.service-link:hover { color: var(--accent); gap: 10px; }
+.service-link:hover svg { transform: translateX(2px); }
+
 /* ===== PROCESS ===== */
 .process-steps {
   display: grid;
